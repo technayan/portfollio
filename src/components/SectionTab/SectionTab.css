@@ -1,0 +1,15 @@
+.section-tab-block {
+  margin-bottom: 8px;
+}
+
+.section-tab-body {
+  border: 1px solid var(--color-border);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  padding: 28px 28px 0;
+}
+
+@media (max-width: 600px) {
+  .section-tab-body {
+    padding: 20px 20px 0;
+  }
+}
